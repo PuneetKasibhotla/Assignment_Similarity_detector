@@ -73,7 +73,7 @@ def show_context_evidence(review, pair, documents):
         elif set(key) <= review["common_docs"]:
             st.caption("Both answers contain ideas found across the class. Too little distinctive evidence surfaced for this pair.")
         else:
-            st.caption("No distinctive passage pair met the review criteria.")
+            st.caption("No unusual shared passages were found between the reviewed pairs.")
     for _, left, right, details in matches:
         st.caption("Shared details uncommon in this batch: " + ", ".join(details))
         for column, index, passage in zip(st.columns(2, border=True), key, (left, right)):
@@ -112,9 +112,9 @@ def show_results(batch, sample, reference):
     filtered = False
     if review and review["checked"]:
         count = len(review["pairs"])
-        st.caption(f"{count} of {len(pairs)} pairs have distinctive passages to review. These are leads for the teacher.")
+        st.caption(f"{count} of {len(pairs)} pairs share unusual passages worth reviewing. These are leads for the teacher.")
         if count:
-            filtered = st.checkbox("Only show pairs with distinctive passages", key="only_candidates")
+            filtered = st.checkbox("Only show pairs with unusual shared passages", key="only_candidates")
     elif review:
         st.info(review["message"])
 

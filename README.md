@@ -47,7 +47,7 @@ The script creates `prepared_tasks/task_a` through `task_e`, each containing onl
 
 ## Review possible paraphrases
 
-Select a folder of English assignments. Optionally paste the expected answer or a lecture example under **Question and reference answer (optional)**. Click **Check for possible paraphrases**. The ordinary wording scores stay visible. Use **Only show pairs with distinctive passages** to jump to the evidence. Excerpts are shown in the same left/right order as the filenames in the table.
+Select a folder of English assignments. Optionally paste the expected answer or a lecture example under **Question and reference answer (optional)**. Click **Check for possible paraphrases**. The ordinary wording scores stay visible. Use **Only show pairs with unusual shared passages** to jump to the evidence. Excerpts are shown in the same left/right order as the filenames in the table.
 
 The checker splits the scored answer into passages of six or more words, respecting template boundaries. It compares passage vectors across every eligible pair. It suppresses passages close to the reference or present in at least 30% of submissions (at least three). A candidate must also share at least two uncommon terms outside the reference, including a non-numeric term. Two answers shorter than 25 words each need a shared numeric detail as well. With fewer than five eligible submissions, supply a reference to run the review. These conservative prototype settings can miss entirely reworded material and repeated copying across a large group. A lead needs a teacher’s judgment.
 
