@@ -1,0 +1,19 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+
+# Local archives and macOS metadata
+*.zip
+.DS_Store
+
+# Local credentials and Streamlit secrets
+.env
+.streamlit/secrets.toml
+
+# Local workspace tooling
+/.agents/

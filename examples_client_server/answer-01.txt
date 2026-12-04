@@ -1,0 +1,1 @@
+A client sends a request to a server, and the server sends a response.

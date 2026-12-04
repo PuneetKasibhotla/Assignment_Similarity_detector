@@ -1,0 +1,1 @@
+A web browser asks a server for a page and receives the content.

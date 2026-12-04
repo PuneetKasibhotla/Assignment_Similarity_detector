@@ -1,0 +1,1 @@
+A server receives requests from its clients and responds with the requested information.
